@@ -1,0 +1,436 @@
+.banner {
+  height: 500px;
+  background-color: #f5f5f5;
+}
+
+.banner .wrapper {
+  width: 1240px;
+  height: 500px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* ul与父级一样宽，三个li在弹性盒子里会被压缩，设置ul宽度即可 */
+.banner .pic {
+  display: flex;
+  width: 3720px;
+}
+
+/* subnav */
+.banner .subnav {
+  width: 250px;
+  height: 500px;
+  background-color: rgba(0, 0, 0, 0.42);
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.banner .subnav ul li {
+  display: flex;
+  cursor: pointer;
+  justify-content: space-between;
+  height: 50px;
+  padding-left: 29px;
+  padding-right: 12px;
+  line-height: 50px;
+  color: #fff;
+}
+
+.banner .subnav ul li div a {
+  color: #fff;
+  margin-right: 5px;
+  font-size: 14px;
+}
+
+/* 箭头美化 */
+.banner .subnav ul li span {
+  font-size: 14px;
+  padding-top: 2px;
+}
+
+.banner .subnav ul li div .classify {
+  margin-right: 14px;
+  font-size: 16px;
+}
+
+.banner .subnav ul li:hover {
+  background-color: #00be9a;
+}
+
+/* 圆点区域 */
+.banner ol {
+  display: flex;
+  position: absolute; /*绝对定位*/
+  bottom: 17px;
+  right: 16px;
+}
+
+.banner ol li {
+  width: 22px;
+  height: 22px;
+  margin-left: 8px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.banner ol i {
+  display: block;
+  width: 14px;
+  height: 14px;
+  margin: 4px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+}
+
+/* 默认选中状态 */
+.banner ol .active {
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+.banner ol .active i {
+  background-color: #fff;
+}
+
+/* 新鲜好物 */
+/* 公共样式区域1 */
+.title {
+  display: flex;
+  justify-content: space-between;
+  height: 42px;
+  margin-top: 40px;
+  margin-bottom: 30px;
+}
+
+.title .left {
+  display: flex;
+}
+
+.title .left h3 {
+  font-size: 30px;
+  margin-right: 35px;
+}
+
+.title .left p {
+  align-self: flex-end;
+  font-size: 16px;
+  color: #a1a1a1;
+}
+
+.title .right .more {
+  line-height: 42px;
+  color: #a1a1a1;
+}
+
+.title .right .more .icon-arrow-right-bold {
+  margin-left: 10px;
+}
+/* 公共样式区域1 */
+
+/* 公共样式区域2 */
+.bd ul {
+  display: flex;
+  justify-content: space-between;
+}
+
+.goods .bd ul li {
+  width: 304px;
+  height: 404px;
+  background-color: #eef9f4;
+}
+
+.bd ul li .pic {
+  width: 304px;
+  height: 304px;
+}
+
+.bd ul li .text {
+  text-align: center;
+}
+
+.bd ul li .text h4 {
+  margin-top: 17.5px;
+  margin-bottom: 8.5px;
+  font-size: 20px;
+}
+/* 公共样式区域2 */
+
+.goods .bd ul li .text p {
+  color: #aa2213;
+  font-size: 18px;
+}
+
+.goods .bd ul li .text span {
+  font-size: 22px;
+  margin-left: 3px;
+}
+
+/* 人气推荐 */
+.recommend .bd ul li {
+  width: 304px;
+  height: 404px;
+  background-color: #fff;
+}
+
+.recommend .bd ul li .text h4 {
+  margin-bottom: 15px;
+}
+
+.recommend .bd ul li .text p {
+  color: #a1a1a1;
+}
+
+/* 热门品牌 */
+.brand {
+  margin-top: 60px;
+  background-color: #f5f5f5;
+  height: 468px;
+}
+
+.brand .wrapper {
+  height: 468px;
+  /* background-color: pink; */
+  overflow: hidden; /* 外边距塌陷问题 */
+}
+
+.brand .title {
+  position: relative;
+  margin-bottom: 40px;
+}
+
+.brand .button {
+  display: flex;
+  position: absolute;
+  right: 0;
+  bottom: -25px;
+}
+
+.brand .button a {
+  width: 20px;
+  height: 20px;
+  margin-left: 12px;
+  text-align: center;
+  line-height: 20px;
+  color: #fff;
+}
+
+.brand .button .prev {
+  background-color: #e2e2e2;
+}
+
+.brand .button .next {
+  background-color: #00c099;
+}
+
+.brand .bd ul li {
+  width: 244px;
+  height: 306px;
+}
+
+/* 生鲜 */
+.fresh .title {
+  margin-top: 60px;
+  margin-bottom: 20px;
+}
+
+.title .right {
+  display: flex;
+}
+
+.title .right ul {
+  display: flex;
+  margin-top: 12px;
+  margin-right: 58px;
+}
+
+.title .right ul li a {
+  display: block;
+  height: 20px;
+  margin-left: 6px;
+  padding: 0 7px; /* 若元素大小想根据内容撑开，不设置宽，设置左右padding即可 */
+  line-height: 20px;
+}
+
+.title .right ul .active {
+  background-color: #00be9a;
+  color: #fff;
+}
+
+/* 生鲜内容 */
+.content {
+  display: flex;
+  justify-content: space-between;
+}
+
+.content .left {
+  width: 248px;
+  height: 610px;
+}
+
+.content .right {
+  width: 968px;
+  height: 610px;
+}
+
+/* 产品卡片 */
+.content .right ul {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.content .right ul li {
+  position: relative;
+  overflow: hidden; /* 隐藏绿色cover */
+  width: 242px;
+  height: 305px;
+  padding: 10px 21px 0;
+  border: 2px solid #fff;
+}
+
+.content .right .pic {
+  width: 200px;
+  height: 180px;
+}
+
+.content .right .text .info {
+  height: 60px;
+  margin-top: 10px;
+  margin-bottom: 4px;
+  line-height: 19px;
+}
+
+.content .right .text .price {
+  font-size: 16px;
+  color: #aa2213;
+}
+.content .right .text .price span {
+  font-size: 22px;
+  margin-left: 5px;
+}
+
+/* 产品底部区域 */
+.content .right .cover {
+  position: absolute;
+  left: 0;
+  bottom: -86px;
+  width: 242px;
+  height: 84px;
+  padding-top: 15px;
+  text-align: center;
+  background-color: #00be9a;
+  color: #fff;
+  transition: all 0.5s;
+}
+
+.content .right .cover p:first-child {
+  font-size: 18px;
+}
+
+.content .right .cover p:nth-child(2) {
+  width: 120px;
+  height: 1px;
+  margin: 3px auto 6px;
+  background-color: rgba(255, 255, 255, 0.11);
+}
+
+.content .right .cover p:last-child {
+  font-size: 13px;
+}
+
+.content .right .cover p:last-child span {
+  font-size: 14px;
+}
+
+/* 鼠标悬停显示cover */
+.content .right ul li:hover .cover {
+  bottom: 0;
+}
+
+.content .right ul li:hover {
+  border: 2px solid #00be9a;
+}
+
+/* 专题区域 */
+.topic {
+  margin-bottom: 40px;
+}
+
+.topic .title {
+  margin-top: 100px;
+}
+
+.topic .topic-bd ul {
+  display: flex;
+  justify-content: space-between;
+}
+
+.topic .topic-bd ul li {
+  width: 405px;
+  height: 355px;
+}
+
+.topic .topic-bd .pic {
+  width: 405px;
+  height: 288px;
+  /* 定位效果 */
+  position: relative;
+}
+
+.topic .topic-bd .text {
+  width: 405px;
+  height: 67px;
+  padding: 0 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #666;
+}
+
+.topic .topic-bd .text .left {
+  display: flex;
+}
+
+.topic .topic-bd .text .left p {
+  margin-right: 20px;
+}
+
+.topic .topic-bd .text .left p:first-child .icon-favorites-fill {
+  color: #aa2213;
+}
+
+/* 定位区域 */
+.topic .topic-bd .pic .cover {
+  width: 405px;
+  height: 90px;
+  padding: 0 15px;
+  position: absolute;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  bottom: 0;
+  left: 0;
+  background-image: linear-gradient(180deg, rgba(137, 137, 137, 0) 0%, rgba(0, 0, 0, 0.9) 100%);
+}
+
+.topic .topic-bd .pic .cover .left {
+  color: #fff;
+}
+
+.topic .topic-bd .pic .cover .left h4 {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.topic .topic-bd .pic .cover .right {
+  padding: 0 7px;
+  height: 25px;
+  background-color: #fff;
+  color: #aa2113;
+  font-size: 15px;
+  line-height: 25px;
+}
+
+.topic .topic-bd .pic .cover .right span {
+  font-size: 18px;
+}
